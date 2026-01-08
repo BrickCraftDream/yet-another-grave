@@ -1,0 +1,5 @@
+name: yet-another-grave
+version: '1.0'
+main: net.brickcraftdream.yetanothergrave.YetAnotherGrave
+api-version: '1.21.11'
+load: STARTUP
